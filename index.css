@@ -1,0 +1,83 @@
+body{
+    background-color: maroon;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+footer{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: centers;
+}
+h1{
+    color: goldenrod;
+    font-size: 50px;
+    background-color: black;
+    border: grey solid 5px;
+    border-radius: 15px;
+    text-align: center;
+
+}
+
+#message-el{
+    color: lightblue;
+    border: solid black 2px;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 15px;
+}
+
+#cards{
+    color: lightblue;
+    border: solid black 2px;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 15px;
+    margin: 25px auto;
+    padding: 20px;
+}
+
+#sum{
+    color: lightblue;
+    border: solid black 2px;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 15px;
+    margin:25px auto;
+    padding: 20px;
+}
+
+/* .class{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+} */
+
+#but{
+    background-color: goldenrod;
+    font-size: 25px;
+    width: 150px;
+    padding: 5px auto;
+    font-weight: bolder;
+    align-items: center;
+    border: none;
+    margin: auto 42px;
+    border: 2px solid whitesmoke;  
+}
+
+#player-el{
+    color: white;
+    font-size: 25px;
+    width: 150px;
+    padding: 5px auto;
+    font-weight: bolder;
+    align-items: center;
+    border: none;
+    margin: auto 42px;
+    border: 2px solid whitesmoke;  
+    text-align: center;
+}
